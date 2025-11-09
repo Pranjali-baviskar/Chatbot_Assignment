@@ -1,0 +1,22 @@
+# flow_chatbot
+flask_sqlalchemy
+
+# Core
+langchain
+langchain-openai
+faiss-cpu
+python-dotenv
+
+streamlit
+# Document handling
+pypdf        # For PDF loaders
+unstructured # For handling multiple file types
+
+# Web scraping (optional)
+requests
+
+
+# API/web framework (choose one)
+flask
+
+
